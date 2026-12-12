@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "read-it-never"
+version = "0.1.0"
+description = "Your read-later list, audited. Bookmark export stats and reading debt, 100% local."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mudit Gauniyal" }]
+keywords = ["bookmarks", "read-later", "browser", "cli", "local-first"]
+
+[project.scripts]
+read-it-never = "read_it_never:main"
+
+[project.urls]
+Homepage = "https://github.com/muditgauniyaal/read-it-never"
+
+[tool.setuptools]
+py-modules = ["read_it_never"]
